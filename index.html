@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ポートフォリオ - CHEN YULIN</title>
+  <style>
+    body { font-family: 'Helvetica Neue', Arial, sans-serif; background: #f8f9fa; color: #333; line-height: 1.6; }
+    header { background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.05); position: sticky; top: 0; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; }
+    .logo { font-size: 24px; font-weight: bold; color: #2c3e50; }
+    .nav-links { display: flex; list-style: none; gap: 20px; }
+    .nav-links a { text-decoration: none; color: #555; font-weight: 500; transition: 0.3s; }
+    .nav-links a:hover { color: #3498db; }
+    section { padding: 80px 0; }
+    .hero { background: linear-gradient(135deg, #3498db, #2c3e50); color: white; text-align: center; padding: 120px 20px; }
+    .hero h1 { font-size: 48px; margin-bottom: 20px; }
+    .btn { display: inline-block; background: white; color: #3498db; padding: 12px 30px; border-radius: 30px; text-decoration: none; font-weight: 600; }
+    .section-title { text-align: center; margin-bottom: 50px; }
+    .section-title h2 { font-size: 36px; color: #2c3e50; margin-bottom: 15px; }
+    .skills-container, .projects-grid, .contact-info { display: grid; gap: 30px; }
+    .skills-container { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .skill-card, .project-card, .contact-item { background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); padding: 30px; }
+    .skill-card h3 { margin-bottom: 10px; color: #2c3e50; }
+    footer { background: #2c3e50; color: white; text-align: center; padding: 30px 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">CHEN YULIN</div>
+      <ul class="nav-links">
+        <li><a href="#about">自己紹介</a></li>
+        <li><a href="#skills">スキル</a></li>
+        <li><a href="#projects">制作物</a></li>
+        <li><a href="#contact">連絡先</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>こんにちは、陳宇霖（チン ウリン）です</h1>
+    <p>名古屋市立大学大学院 経済学研究科 修士2年｜経済学 × IT｜フロントエンド開発に挑戦中</p>
+    <a href="#projects" class="btn">制作物を見る</a>
+  </section>
+
+  <section id="about">
+    <div class="section-title">
+      <h2>自己紹介</h2>
+      <p>経済学の視点を活かし、データ分析やWeb開発を通じて課題解決に取り組んでいます。</p>
+    </div>
+    <div style="max-width:800px;margin:0 auto;">
+      <p>中国出身で、現在は名古屋に在住しています。大学・大学院を通して経済学を専攻し、公共経済学を中心に研究しています。研究の中でPythonやWeb技術に触れたことをきっかけに、IT分野に興味を持ちました。</p>
+      <p>現在はフロントエンド開発の学習を進めており、このサイトも自作したものです。HTML・CSS・JavaScriptを用いて、シンプルで見やすいデザインを意識しました。</p>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#f0f3f5;">
+    <div class="section-title">
+      <h2>スキル</h2>
+      <p>基礎を大切に、継続してスキルを磨いています。</p>
+    </div>
+    <div class="skills-container container">
+      <div class="skill-card">
+        <h3>プログラミング</h3>
+        <p>HTML / CSS / JavaScript / Python / React（学習中）</p>
+      </div>
+      <div class="skill-card">
+        <h3>データ分析</h3>
+        <p>Python（NumPy, pandas）によるデータ処理・可視化</p>
+      </div>
+      <div class="skill-card">
+        <h3>資格</h3>
+        <p>日本語能力試験 N1 / 基本情報技術者試験（合格）</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-title">
+      <h2>制作物</h2>
+      <p>自作のWebサイトや学習成果の一部を紹介します。</p>
+    </div>
+    <div class="projects-grid container">
+      <div class="project-card">
+        <h3>ポートフォリオサイト</h3>
+        <p>HTMLとCSSを中心に構築した自己紹介サイト。デザインからコーディングまで一貫して制作。</p>
+      </div>
+      <div class="project-card">
+        <h3>データ分析ツール</h3>
+        <p>Pythonを用いて企業財務データを可視化するツールを開発中。経済研究とITを融合した試み。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#f0f3f5;">
+    <div class="section-title">
+      <h2>連絡先</h2>
+      <p>ご興味をお持ちいただけましたら、お気軽にご連絡ください。</p>
+    </div>
+    <div class="contact-info container">
+      <div class="contact-item">
+        <h3>メール</h3>
+        <p>15356766856cyl@gmail.com</p>
+      </div>
+      <div class="contact-item">
+        <h3>所在地</h3>
+        <p>愛知県名古屋市昭和区</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CHEN YULIN - Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
